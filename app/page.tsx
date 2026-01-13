@@ -1,5 +1,5 @@
 import Image from "@/node_modules/next/image"
-import logo from '../public/images/'
+
 
 export default function page() {
   return (
